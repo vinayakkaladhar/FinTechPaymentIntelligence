@@ -1,4 +1,14 @@
+import sys
+from pathlib import Path
+
 import streamlit as st
+
+# Hosts start the app with "streamlit run", which only makes the ui folder
+# importable. Add the project root so the other packages are found too.
+ROOT = str(Path(__file__).resolve().parent.parent)
+
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 
 from ui.services import service_status
 
