@@ -1,0 +1,436 @@
+{
+  "summary": {
+    "specific": {
+      "questions": 18,
+      "documents_first": {
+        "recall": 0.38,
+        "precision": 0.353
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0
+      }
+    },
+    "plain": {
+      "questions": 6,
+      "documents_first": {
+        "recall": 0.691,
+        "precision": 0.8
+      },
+      "with_graph_search": {
+        "recall": 0.691,
+        "precision": 0.8
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "group": "specific",
+      "question": "Why did partner payouts fail, and which partners were affected?",
+      "expected_incidents": 7,
+      "expected_transactions": 18,
+      "documents_first": {
+        "recall": 0.2857142857142857,
+        "precision": 0.5,
+        "transactions_found": 5
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 18
+      }
+    },
+    {
+      "id": "Q02",
+      "group": "specific",
+      "question": "Which refunds failed because of an incident?",
+      "expected_incidents": 7,
+      "expected_transactions": 22,
+      "documents_first": {
+        "recall": 0.2857142857142857,
+        "precision": 0.4,
+        "transactions_found": 9
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 22
+      }
+    },
+    {
+      "id": "Q03",
+      "group": "specific",
+      "question": "Which incidents caused failed settlements?",
+      "expected_incidents": 7,
+      "expected_transactions": 18,
+      "documents_first": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 18
+      }
+    },
+    {
+      "id": "Q04",
+      "group": "specific",
+      "question": "Which incidents hit transactions routed through Stripe?",
+      "expected_incidents": 6,
+      "expected_transactions": 10,
+      "documents_first": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 10
+      }
+    },
+    {
+      "id": "Q05",
+      "group": "specific",
+      "question": "Which payouts through Adyen failed?",
+      "expected_incidents": 6,
+      "expected_transactions": 7,
+      "documents_first": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 7
+      }
+    },
+    {
+      "id": "Q06",
+      "group": "specific",
+      "question": "Did any refunds sent through Worldpay or PayPal fail?",
+      "expected_incidents": 7,
+      "expected_transactions": 11,
+      "documents_first": {
+        "recall": 0.42857142857142855,
+        "precision": 0.75,
+        "transactions_found": 5
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 11
+      }
+    },
+    {
+      "id": "Q07",
+      "group": "specific",
+      "question": "What went wrong with the Payment Gateway?",
+      "expected_incidents": 2,
+      "expected_transactions": 30,
+      "documents_first": {
+        "recall": 1.0,
+        "precision": 0.5,
+        "transactions_found": 30
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 30
+      }
+    },
+    {
+      "id": "Q08",
+      "group": "specific",
+      "question": "What incidents affected the Partner Payout service?",
+      "expected_incidents": 2,
+      "expected_transactions": 18,
+      "documents_first": {
+        "recall": 0.5,
+        "precision": 0.25,
+        "transactions_found": 11
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 18
+      }
+    },
+    {
+      "id": "Q09",
+      "group": "specific",
+      "question": "Why was the Refund Service degraded?",
+      "expected_incidents": 2,
+      "expected_transactions": 27,
+      "documents_first": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "transactions_found": 27
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 27
+      }
+    },
+    {
+      "id": "Q10",
+      "group": "specific",
+      "question": "Has Fraud Detection had any incidents?",
+      "expected_incidents": 4,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 0.25,
+        "precision": 0.25,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q11",
+      "group": "specific",
+      "question": "Did the Message Queue have any incidents?",
+      "expected_incidents": 0,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q12",
+      "group": "specific",
+      "question": "Which incidents were caused by a database migration?",
+      "expected_incidents": 8,
+      "expected_transactions": 25,
+      "documents_first": {
+        "recall": 0.625,
+        "precision": 1.0,
+        "transactions_found": 25
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 25
+      }
+    },
+    {
+      "id": "Q13",
+      "group": "specific",
+      "question": "Which security patches led to incidents?",
+      "expected_incidents": 13,
+      "expected_transactions": 35,
+      "documents_first": {
+        "recall": 0.38461538461538464,
+        "precision": 1.0,
+        "transactions_found": 20
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 35
+      }
+    },
+    {
+      "id": "Q14",
+      "group": "specific",
+      "question": "Which incidents produced timeouts?",
+      "expected_incidents": 8,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 0.25,
+        "precision": 0.4,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q15",
+      "group": "specific",
+      "question": "List the P1 incidents with validation errors.",
+      "expected_incidents": 4,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 0.5,
+        "precision": 0.5,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q16",
+      "group": "specific",
+      "question": "What did deployment DEP-0036 break?",
+      "expected_incidents": 1,
+      "expected_transactions": 14,
+      "documents_first": {
+        "recall": 1.0,
+        "precision": 0.2,
+        "transactions_found": 14
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 14
+      }
+    },
+    {
+      "id": "Q17",
+      "group": "specific",
+      "question": "Summarise INC-0029.",
+      "expected_incidents": 1,
+      "expected_transactions": 7,
+      "documents_first": {
+        "recall": 0.0,
+        "precision": 0.0,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 7
+      }
+    },
+    {
+      "id": "Q18",
+      "group": "specific",
+      "question": "Which incidents affected partner PTR-0034?",
+      "expected_incidents": 3,
+      "expected_transactions": 5,
+      "documents_first": {
+        "recall": 0.3333333333333333,
+        "precision": 0.2,
+        "transactions_found": 2
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "transactions_found": 5
+      }
+    },
+    {
+      "id": "Q19",
+      "group": "plain",
+      "question": "Which incidents were about login or permission problems?",
+      "expected_incidents": 13,
+      "expected_transactions": 35,
+      "documents_first": {
+        "recall": 0.3076923076923077,
+        "precision": 1.0,
+        "transactions_found": 28
+      },
+      "with_graph_search": {
+        "recall": 0.3076923076923077,
+        "precision": 1.0,
+        "transactions_found": 28
+      }
+    },
+    {
+      "id": "Q20",
+      "group": "plain",
+      "question": "When did the system become slow after a release?",
+      "expected_incidents": 7,
+      "expected_transactions": 11,
+      "documents_first": {
+        "recall": 0.7142857142857143,
+        "precision": 1.0,
+        "transactions_found": 11
+      },
+      "with_graph_search": {
+        "recall": 0.7142857142857143,
+        "precision": 1.0,
+        "transactions_found": 11
+      }
+    },
+    {
+      "id": "Q21",
+      "group": "plain",
+      "question": "Has changing the table structure ever broken anything?",
+      "expected_incidents": 8,
+      "expected_transactions": 25,
+      "documents_first": {
+        "recall": 0.625,
+        "precision": 1.0,
+        "transactions_found": 11
+      },
+      "with_graph_search": {
+        "recall": 0.625,
+        "precision": 1.0,
+        "transactions_found": 11
+      }
+    },
+    {
+      "id": "Q22",
+      "group": "plain",
+      "question": "Have we had trouble with calculating tax?",
+      "expected_incidents": 3,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 1.0,
+        "precision": 0.6,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 0.6,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q23",
+      "group": "plain",
+      "question": "What problems have we had converting money between currencies?",
+      "expected_incidents": 2,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 1.0,
+        "precision": 0.4,
+        "transactions_found": 0
+      }
+    },
+    {
+      "id": "Q24",
+      "group": "plain",
+      "question": "Has a wrong setting ever caused an outage?",
+      "expected_incidents": 8,
+      "expected_transactions": 0,
+      "documents_first": {
+        "recall": 0.5,
+        "precision": 0.8,
+        "transactions_found": 0
+      },
+      "with_graph_search": {
+        "recall": 0.5,
+        "precision": 0.8,
+        "transactions_found": 0
+      }
+    }
+  ]
+}

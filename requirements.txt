@@ -10,3 +10,5 @@ langchain-huggingface
 sentence-transformers
 langchain-text-splitters
 langchain_chroma
+streamlit
+langchain-groq

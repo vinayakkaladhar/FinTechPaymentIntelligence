@@ -1,2 +1,5 @@
 # Project exclude paths
-/graph-rag-payment-intelligence/.venv/
+/.venv/
+/.venv-py315-old/
+.env
+__pycache__/

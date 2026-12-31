@@ -52,6 +52,9 @@ def ingest_documents():
         persist_directory=CHROMA_PATH
     )
 
+    # Start from an empty collection so running this twice doesn't store
+    # every passage twice.
+    vector_store.reset_collection()
     vector_store.add_documents(chunks)
 
     print("Documents successfully stored in Chroma!")

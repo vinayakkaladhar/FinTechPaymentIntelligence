@@ -1,0 +1,657 @@
+[
+  {
+    "id": "Q01",
+    "group": "specific",
+    "question": "Why did partner payouts fail, and which partners were affected?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-002005",
+      "TXN-002842",
+      "TXN-003344",
+      "TXN-003393",
+      "TXN-003762",
+      "TXN-004196",
+      "TXN-004792",
+      "TXN-004876",
+      "TXN-005419",
+      "TXN-005509",
+      "TXN-006427",
+      "TXN-006711",
+      "TXN-007177",
+      "TXN-007506",
+      "TXN-007691",
+      "TXN-007844",
+      "TXN-007969",
+      "TXN-008295"
+    ]
+  },
+  {
+    "id": "Q02",
+    "group": "specific",
+    "question": "Which refunds failed because of an incident?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000133",
+      "TXN-000193",
+      "TXN-000639",
+      "TXN-001406",
+      "TXN-001456",
+      "TXN-001462",
+      "TXN-001706",
+      "TXN-002742",
+      "TXN-003417",
+      "TXN-003431",
+      "TXN-004918",
+      "TXN-005452",
+      "TXN-005541",
+      "TXN-006049",
+      "TXN-006529",
+      "TXN-006530",
+      "TXN-006801",
+      "TXN-007666",
+      "TXN-008445",
+      "TXN-008615",
+      "TXN-009008",
+      "TXN-009728"
+    ]
+  },
+  {
+    "id": "Q03",
+    "group": "specific",
+    "question": "Which incidents caused failed settlements?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000508",
+      "TXN-000568",
+      "TXN-001113",
+      "TXN-001461",
+      "TXN-001480",
+      "TXN-002162",
+      "TXN-002225",
+      "TXN-002419",
+      "TXN-003460",
+      "TXN-003500",
+      "TXN-003993",
+      "TXN-004168",
+      "TXN-004292",
+      "TXN-006092",
+      "TXN-006205",
+      "TXN-008267",
+      "TXN-008454",
+      "TXN-008591"
+    ]
+  },
+  {
+    "id": "Q04",
+    "group": "specific",
+    "question": "Which incidents hit transactions routed through Stripe?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000568",
+      "TXN-001461",
+      "TXN-002162",
+      "TXN-002842",
+      "TXN-003705",
+      "TXN-004196",
+      "TXN-004374",
+      "TXN-004881",
+      "TXN-007221",
+      "TXN-007506"
+    ]
+  },
+  {
+    "id": "Q05",
+    "group": "specific",
+    "question": "Which payouts through Adyen failed?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029"
+    ],
+    "expected_transactions": [
+      "TXN-003344",
+      "TXN-003393",
+      "TXN-004876",
+      "TXN-005509",
+      "TXN-007177",
+      "TXN-007844",
+      "TXN-007969"
+    ]
+  },
+  {
+    "id": "Q06",
+    "group": "specific",
+    "question": "Did any refunds sent through Worldpay or PayPal fail?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0007",
+      "INC-0014",
+      "INC-0024",
+      "INC-0029",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000133",
+      "TXN-000639",
+      "TXN-001406",
+      "TXN-001456",
+      "TXN-002742",
+      "TXN-004918",
+      "TXN-006529",
+      "TXN-006530",
+      "TXN-007666",
+      "TXN-009008",
+      "TXN-009728"
+    ]
+  },
+  {
+    "id": "Q07",
+    "group": "specific",
+    "question": "What went wrong with the Payment Gateway?",
+    "expected_incidents": [
+      "INC-0007",
+      "INC-0014"
+    ],
+    "expected_transactions": [
+      "TXN-000193",
+      "TXN-000508",
+      "TXN-000568",
+      "TXN-000754",
+      "TXN-001461",
+      "TXN-001462",
+      "TXN-001480",
+      "TXN-001546",
+      "TXN-002742",
+      "TXN-002842",
+      "TXN-003287",
+      "TXN-003344",
+      "TXN-003393",
+      "TXN-003431",
+      "TXN-003690",
+      "TXN-003705",
+      "TXN-003892",
+      "TXN-003993",
+      "TXN-004168",
+      "TXN-004506",
+      "TXN-005509",
+      "TXN-005541",
+      "TXN-005882",
+      "TXN-005969",
+      "TXN-006092",
+      "TXN-006529",
+      "TXN-006801",
+      "TXN-006955",
+      "TXN-008514",
+      "TXN-008615"
+    ]
+  },
+  {
+    "id": "Q08",
+    "group": "specific",
+    "question": "What incidents affected the Partner Payout service?",
+    "expected_incidents": [
+      "INC-0024",
+      "INC-0029"
+    ],
+    "expected_transactions": [
+      "TXN-000574",
+      "TXN-001113",
+      "TXN-001174",
+      "TXN-001456",
+      "TXN-002005",
+      "TXN-002162",
+      "TXN-002717",
+      "TXN-004292",
+      "TXN-006530",
+      "TXN-006711",
+      "TXN-006856",
+      "TXN-007177",
+      "TXN-007506",
+      "TXN-007691",
+      "TXN-007844",
+      "TXN-008120",
+      "TXN-008591",
+      "TXN-009728"
+    ]
+  },
+  {
+    "id": "Q09",
+    "group": "specific",
+    "question": "Why was the Refund Service degraded?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005"
+    ],
+    "expected_transactions": [
+      "TXN-000639",
+      "TXN-001706",
+      "TXN-002225",
+      "TXN-002419",
+      "TXN-002503",
+      "TXN-002825",
+      "TXN-003417",
+      "TXN-003500",
+      "TXN-003762",
+      "TXN-004374",
+      "TXN-004876",
+      "TXN-004881",
+      "TXN-005208",
+      "TXN-005419",
+      "TXN-005452",
+      "TXN-005477",
+      "TXN-006049",
+      "TXN-006205",
+      "TXN-006346",
+      "TXN-007221",
+      "TXN-007629",
+      "TXN-007666",
+      "TXN-007969",
+      "TXN-008267",
+      "TXN-008295",
+      "TXN-009008",
+      "TXN-009328"
+    ]
+  },
+  {
+    "id": "Q10",
+    "group": "specific",
+    "question": "Has Fraud Detection had any incidents?",
+    "expected_incidents": [
+      "INC-0015",
+      "INC-0027",
+      "INC-0033",
+      "INC-0042"
+    ],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q11",
+    "group": "specific",
+    "question": "Did the Message Queue have any incidents?",
+    "expected_incidents": [],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q12",
+    "group": "specific",
+    "question": "Which incidents were caused by a database migration?",
+    "expected_incidents": [
+      "INC-0004",
+      "INC-0005",
+      "INC-0008",
+      "INC-0013",
+      "INC-0017",
+      "INC-0028",
+      "INC-0038",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000133",
+      "TXN-001406",
+      "TXN-001706",
+      "TXN-002225",
+      "TXN-003417",
+      "TXN-003460",
+      "TXN-003762",
+      "TXN-004196",
+      "TXN-004792",
+      "TXN-004918",
+      "TXN-005208",
+      "TXN-005419",
+      "TXN-005452",
+      "TXN-006049",
+      "TXN-006094",
+      "TXN-006205",
+      "TXN-006346",
+      "TXN-006427",
+      "TXN-007629",
+      "TXN-007666",
+      "TXN-007969",
+      "TXN-008295",
+      "TXN-008445",
+      "TXN-008454",
+      "TXN-008879"
+    ]
+  },
+  {
+    "id": "Q13",
+    "group": "specific",
+    "question": "Which security patches led to incidents?",
+    "expected_incidents": [
+      "INC-0001",
+      "INC-0003",
+      "INC-0007",
+      "INC-0009",
+      "INC-0012",
+      "INC-0016",
+      "INC-0022",
+      "INC-0023",
+      "INC-0029",
+      "INC-0034",
+      "INC-0042",
+      "INC-0046",
+      "INC-0047"
+    ],
+    "expected_transactions": [
+      "TXN-000193",
+      "TXN-000568",
+      "TXN-000639",
+      "TXN-001480",
+      "TXN-001546",
+      "TXN-002005",
+      "TXN-002162",
+      "TXN-002419",
+      "TXN-002503",
+      "TXN-002717",
+      "TXN-002825",
+      "TXN-002842",
+      "TXN-003287",
+      "TXN-003344",
+      "TXN-003500",
+      "TXN-003690",
+      "TXN-003892",
+      "TXN-003993",
+      "TXN-004168",
+      "TXN-004374",
+      "TXN-004506",
+      "TXN-004876",
+      "TXN-004881",
+      "TXN-005477",
+      "TXN-005509",
+      "TXN-006529",
+      "TXN-006530",
+      "TXN-006711",
+      "TXN-006801",
+      "TXN-006856",
+      "TXN-007221",
+      "TXN-007844",
+      "TXN-008267",
+      "TXN-009008",
+      "TXN-009328"
+    ]
+  },
+  {
+    "id": "Q14",
+    "group": "specific",
+    "question": "Which incidents produced timeouts?",
+    "expected_incidents": [
+      "INC-0019",
+      "INC-0025",
+      "INC-0027",
+      "INC-0031",
+      "INC-0033",
+      "INC-0036",
+      "INC-0037",
+      "INC-0043"
+    ],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q15",
+    "group": "specific",
+    "question": "List the P1 incidents with validation errors.",
+    "expected_incidents": [
+      "INC-0002",
+      "INC-0015",
+      "INC-0040",
+      "INC-0045"
+    ],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q16",
+    "group": "specific",
+    "question": "What did deployment DEP-0036 break?",
+    "expected_incidents": [
+      "INC-0005"
+    ],
+    "expected_transactions": [
+      "TXN-001706",
+      "TXN-002225",
+      "TXN-003417",
+      "TXN-003762",
+      "TXN-005208",
+      "TXN-005419",
+      "TXN-005452",
+      "TXN-006049",
+      "TXN-006205",
+      "TXN-006346",
+      "TXN-007629",
+      "TXN-007666",
+      "TXN-007969",
+      "TXN-008295"
+    ]
+  },
+  {
+    "id": "Q17",
+    "group": "specific",
+    "question": "Summarise INC-0029.",
+    "expected_incidents": [
+      "INC-0029"
+    ],
+    "expected_transactions": [
+      "TXN-002005",
+      "TXN-002162",
+      "TXN-002717",
+      "TXN-006530",
+      "TXN-006711",
+      "TXN-006856",
+      "TXN-007844"
+    ]
+  },
+  {
+    "id": "Q18",
+    "group": "specific",
+    "question": "Which incidents affected partner PTR-0034?",
+    "expected_incidents": [
+      "INC-0003",
+      "INC-0005",
+      "INC-0014"
+    ],
+    "expected_transactions": [
+      "TXN-003393",
+      "TXN-005477",
+      "TXN-006049",
+      "TXN-007969",
+      "TXN-009328"
+    ]
+  },
+  {
+    "id": "Q19",
+    "group": "plain",
+    "question": "Which incidents were about login or permission problems?",
+    "expected_incidents": [
+      "INC-0001",
+      "INC-0003",
+      "INC-0007",
+      "INC-0009",
+      "INC-0012",
+      "INC-0016",
+      "INC-0022",
+      "INC-0023",
+      "INC-0029",
+      "INC-0034",
+      "INC-0042",
+      "INC-0046",
+      "INC-0047"
+    ],
+    "expected_transactions": [
+      "TXN-000193",
+      "TXN-000568",
+      "TXN-000639",
+      "TXN-001480",
+      "TXN-001546",
+      "TXN-002005",
+      "TXN-002162",
+      "TXN-002419",
+      "TXN-002503",
+      "TXN-002717",
+      "TXN-002825",
+      "TXN-002842",
+      "TXN-003287",
+      "TXN-003344",
+      "TXN-003500",
+      "TXN-003690",
+      "TXN-003892",
+      "TXN-003993",
+      "TXN-004168",
+      "TXN-004374",
+      "TXN-004506",
+      "TXN-004876",
+      "TXN-004881",
+      "TXN-005477",
+      "TXN-005509",
+      "TXN-006529",
+      "TXN-006530",
+      "TXN-006711",
+      "TXN-006801",
+      "TXN-006856",
+      "TXN-007221",
+      "TXN-007844",
+      "TXN-008267",
+      "TXN-009008",
+      "TXN-009328"
+    ]
+  },
+  {
+    "id": "Q20",
+    "group": "plain",
+    "question": "When did the system become slow after a release?",
+    "expected_incidents": [
+      "INC-0006",
+      "INC-0011",
+      "INC-0018",
+      "INC-0021",
+      "INC-0024",
+      "INC-0032",
+      "INC-0039"
+    ],
+    "expected_transactions": [
+      "TXN-000574",
+      "TXN-001113",
+      "TXN-001174",
+      "TXN-001456",
+      "TXN-004292",
+      "TXN-007177",
+      "TXN-007506",
+      "TXN-007691",
+      "TXN-008120",
+      "TXN-008591",
+      "TXN-009728"
+    ]
+  },
+  {
+    "id": "Q21",
+    "group": "plain",
+    "question": "Has changing the table structure ever broken anything?",
+    "expected_incidents": [
+      "INC-0004",
+      "INC-0005",
+      "INC-0008",
+      "INC-0013",
+      "INC-0017",
+      "INC-0028",
+      "INC-0038",
+      "INC-0049"
+    ],
+    "expected_transactions": [
+      "TXN-000133",
+      "TXN-001406",
+      "TXN-001706",
+      "TXN-002225",
+      "TXN-003417",
+      "TXN-003460",
+      "TXN-003762",
+      "TXN-004196",
+      "TXN-004792",
+      "TXN-004918",
+      "TXN-005208",
+      "TXN-005419",
+      "TXN-005452",
+      "TXN-006049",
+      "TXN-006094",
+      "TXN-006205",
+      "TXN-006346",
+      "TXN-006427",
+      "TXN-007629",
+      "TXN-007666",
+      "TXN-007969",
+      "TXN-008295",
+      "TXN-008445",
+      "TXN-008454",
+      "TXN-008879"
+    ]
+  },
+  {
+    "id": "Q22",
+    "group": "plain",
+    "question": "Have we had trouble with calculating tax?",
+    "expected_incidents": [
+      "INC-0001",
+      "INC-0032",
+      "INC-0050"
+    ],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q23",
+    "group": "plain",
+    "question": "What problems have we had converting money between currencies?",
+    "expected_incidents": [
+      "INC-0010",
+      "INC-0016"
+    ],
+    "expected_transactions": []
+  },
+  {
+    "id": "Q24",
+    "group": "plain",
+    "question": "Has a wrong setting ever caused an outage?",
+    "expected_incidents": [
+      "INC-0019",
+      "INC-0025",
+      "INC-0027",
+      "INC-0031",
+      "INC-0033",
+      "INC-0036",
+      "INC-0037",
+      "INC-0043"
+    ],
+    "expected_transactions": []
+  }
+]
