@@ -1,0 +1,212 @@
+[
+    {
+        "service_id": "SVC-001",
+        "name": "API Gateway",
+        "criticality": "MEDIUM",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-002",
+        "name": "Payment Orchestrator",
+        "criticality": "CRITICAL",
+        "team": "Team-5",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-003",
+        "name": "Payment Gateway",
+        "criticality": "CRITICAL",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-004",
+        "name": "Partner Management",
+        "criticality": "CRITICAL",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-005",
+        "name": "Partner Payout",
+        "criticality": "MEDIUM",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-006",
+        "name": "Settlement Service",
+        "criticality": "MEDIUM",
+        "team": "Team-7",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-007",
+        "name": "Refund Service",
+        "criticality": "CRITICAL",
+        "team": "Team-1",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-008",
+        "name": "Transaction Service",
+        "criticality": "CRITICAL",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-009",
+        "name": "Fraud Detection",
+        "criticality": "CRITICAL",
+        "team": "Team-1",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-010",
+        "name": "Risk Engine",
+        "criticality": "MEDIUM",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-011",
+        "name": "Ledger Service",
+        "criticality": "MEDIUM",
+        "team": "Team-7",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-012",
+        "name": "Wallet Service",
+        "criticality": "CRITICAL",
+        "team": "Team-8",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-013",
+        "name": "Notification Service",
+        "criticality": "MEDIUM",
+        "team": "Team-5",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-014",
+        "name": "Authentication Service",
+        "criticality": "CRITICAL",
+        "team": "Team-3",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-015",
+        "name": "Authorization Service",
+        "criticality": "MEDIUM",
+        "team": "Team-7",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-016",
+        "name": "Customer Service",
+        "criticality": "HIGH",
+        "team": "Team-5",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-017",
+        "name": "Reporting Service",
+        "criticality": "CRITICAL",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-018",
+        "name": "Reconciliation Service",
+        "criticality": "HIGH",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-019",
+        "name": "Currency Exchange",
+        "criticality": "CRITICAL",
+        "team": "Team-7",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-020",
+        "name": "Tax Calculation",
+        "criticality": "CRITICAL",
+        "team": "Team-6",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-021",
+        "name": "Billing Service",
+        "criticality": "HIGH",
+        "team": "Team-5",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-022",
+        "name": "Webhook Service",
+        "criticality": "CRITICAL",
+        "team": "Team-8",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-023",
+        "name": "Dispute Management",
+        "criticality": "MEDIUM",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-024",
+        "name": "Compliance Service",
+        "criticality": "HIGH",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-025",
+        "name": "Audit Service",
+        "criticality": "MEDIUM",
+        "team": "Team-5",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-026",
+        "name": "Database Service",
+        "criticality": "MEDIUM",
+        "team": "Team-6",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-027",
+        "name": "Message Queue",
+        "criticality": "MEDIUM",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-028",
+        "name": "Cache Service",
+        "criticality": "MEDIUM",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-029",
+        "name": "Monitoring Service",
+        "criticality": "CRITICAL",
+        "team": "Team-4",
+        "status": "ACTIVE"
+    },
+    {
+        "service_id": "SVC-030",
+        "name": "Configuration Service",
+        "criticality": "HIGH",
+        "team": "Team-2",
+        "status": "ACTIVE"
+    }
+]

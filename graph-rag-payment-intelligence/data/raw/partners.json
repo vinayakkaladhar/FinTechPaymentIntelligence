@@ -1,0 +1,1300 @@
+[
+    {
+        "partner_id": "PTR-0001",
+        "name": "Rodriguez, Figueroa and Sanchez",
+        "industry": "TRAVEL",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0002",
+        "name": "Doyle Ltd",
+        "industry": "SUBSCRIPTION",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0003",
+        "name": "Mcclain, Miller and Henderson",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0004",
+        "name": "Davis and Sons",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-004",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0005",
+        "name": "Guzman, Hoffman and Baldwin",
+        "industry": "FOOD_DELIVERY",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0006",
+        "name": "Gardner, Robinson and Lawrence",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0007",
+        "name": "Blake and Sons",
+        "industry": "SUBSCRIPTION",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-001",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0008",
+        "name": "Henderson, Ramirez and Lewis",
+        "industry": "FOOD_DELIVERY",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0009",
+        "name": "Garcia-James",
+        "industry": "TRAVEL",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0010",
+        "name": "Abbott-Munoz",
+        "industry": "FOOD_DELIVERY",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0011",
+        "name": "Blair PLC",
+        "industry": "FOOD_DELIVERY",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0012",
+        "name": "Dudley Group",
+        "industry": "SUBSCRIPTION",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-005",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0013",
+        "name": "Arnold Ltd",
+        "industry": "E_COMMERCE",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0014",
+        "name": "Mcclure, Ward and Lee",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0015",
+        "name": "Williams and Sons",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-005",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0016",
+        "name": "Galloway-Wyatt",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0017",
+        "name": "James Group",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0018",
+        "name": "Flowers, Martin and Kelly",
+        "industry": "TRAVEL",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0019",
+        "name": "Adams, Zuniga and Wong",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0020",
+        "name": "Reid, Ferguson and Sanchez",
+        "industry": "FOOD_DELIVERY",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0021",
+        "name": "Gray-Mayo",
+        "industry": "E_COMMERCE",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0022",
+        "name": "Watts, Robinson and Nguyen",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0023",
+        "name": "Perez Inc",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0024",
+        "name": "Morales-Jones",
+        "industry": "FOOD_DELIVERY",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0025",
+        "name": "Walter, Edwards and Rios",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0026",
+        "name": "Wilkerson-Day",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0027",
+        "name": "Baker and Sons",
+        "industry": "FOOD_DELIVERY",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0028",
+        "name": "Hoffman, Baker and Richards",
+        "industry": "E_COMMERCE",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0029",
+        "name": "Ross, Robinson and Bright",
+        "industry": "E_COMMERCE",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-001",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0030",
+        "name": "Snyder, Campos and Callahan",
+        "industry": "FOOD_DELIVERY",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0031",
+        "name": "Burton Ltd",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-004",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0032",
+        "name": "Carlson-Cruz",
+        "industry": "FOOD_DELIVERY",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0033",
+        "name": "Ferrell, Rice and Maddox",
+        "industry": "SUBSCRIPTION",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0034",
+        "name": "Frazier Inc",
+        "industry": "TRAVEL",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0035",
+        "name": "Dyer, Potter and Mack",
+        "industry": "SUBSCRIPTION",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0036",
+        "name": "Rodriguez-Graham",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0037",
+        "name": "Smith-Bowen",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0038",
+        "name": "Baker, Mason and White",
+        "industry": "SUBSCRIPTION",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0039",
+        "name": "Harrell LLC",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0040",
+        "name": "Romero, Gonzalez and Brooks",
+        "industry": "TRAVEL",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0041",
+        "name": "Ryan PLC",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0042",
+        "name": "George Group",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0043",
+        "name": "Rodriguez LLC",
+        "industry": "TRAVEL",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0044",
+        "name": "Allen-Allen",
+        "industry": "FOOD_DELIVERY",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0045",
+        "name": "Arroyo, Miller and Tucker",
+        "industry": "FOOD_DELIVERY",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0046",
+        "name": "Spence PLC",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0047",
+        "name": "Anderson Group",
+        "industry": "FOOD_DELIVERY",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0048",
+        "name": "Martin, Rose and Obrien",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0049",
+        "name": "Hickman Ltd",
+        "industry": "E_COMMERCE",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0050",
+        "name": "Harris, Collins and Carney",
+        "industry": "TRAVEL",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0051",
+        "name": "Brooks, Lam and Hayes",
+        "industry": "FOOD_DELIVERY",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0052",
+        "name": "Walker LLC",
+        "industry": "SUBSCRIPTION",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0053",
+        "name": "Chapman and Sons",
+        "industry": "TRAVEL",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0054",
+        "name": "Robinson, Jones and Welch",
+        "industry": "TRAVEL",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0055",
+        "name": "Jones Inc",
+        "industry": "TRAVEL",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-002",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0056",
+        "name": "Jones-Young",
+        "industry": "TRAVEL",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0057",
+        "name": "Washington, Ryan and Cummings",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0058",
+        "name": "Johnston, Sanchez and Kennedy",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0059",
+        "name": "Lee-Davis",
+        "industry": "TRAVEL",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0060",
+        "name": "Gomez-Jenkins",
+        "industry": "TRAVEL",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0061",
+        "name": "Brown, Valdez and Lucas",
+        "industry": "E_COMMERCE",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0062",
+        "name": "Powell LLC",
+        "industry": "FOOD_DELIVERY",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0063",
+        "name": "Wright and Sons",
+        "industry": "FOOD_DELIVERY",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0064",
+        "name": "West, Henderson and Ramirez",
+        "industry": "SUBSCRIPTION",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0065",
+        "name": "Baxter Inc",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-001",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0066",
+        "name": "Morton-Chase",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0067",
+        "name": "Williams PLC",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0068",
+        "name": "Novak and Sons",
+        "industry": "SUBSCRIPTION",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-004",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0069",
+        "name": "Russell Group",
+        "industry": "SUBSCRIPTION",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0070",
+        "name": "Hancock Inc",
+        "industry": "FOOD_DELIVERY",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0071",
+        "name": "Gray Group",
+        "industry": "SUBSCRIPTION",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-003",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0072",
+        "name": "House-Glover",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-001",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0073",
+        "name": "Henderson-Bernard",
+        "industry": "TRAVEL",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0074",
+        "name": "Stanley, Tucker and Lee",
+        "industry": "SUBSCRIPTION",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0075",
+        "name": "Novak PLC",
+        "industry": "SUBSCRIPTION",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0076",
+        "name": "Daniels, Adkins and Brown",
+        "industry": "E_COMMERCE",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0077",
+        "name": "Woods, Calhoun and Schmidt",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-004",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0078",
+        "name": "Yu Inc",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0079",
+        "name": "Jones Inc",
+        "industry": "SUBSCRIPTION",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-004",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0080",
+        "name": "Hensley, Powell and David",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0081",
+        "name": "Sanchez, Wheeler and Harvey",
+        "industry": "TRAVEL",
+        "country": "France",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0082",
+        "name": "Sandoval-Cunningham",
+        "industry": "TRAVEL",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0083",
+        "name": "Donovan-Harris",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0084",
+        "name": "Edwards, Baker and Anderson",
+        "industry": "SUBSCRIPTION",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0085",
+        "name": "Evans, Stewart and Walton",
+        "industry": "FOOD_DELIVERY",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0086",
+        "name": "Smith PLC",
+        "industry": "SUBSCRIPTION",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0087",
+        "name": "Ferrell, Jones and Lewis",
+        "industry": "SUBSCRIPTION",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0088",
+        "name": "Anderson-Bailey",
+        "industry": "SUBSCRIPTION",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-005",
+            "PRV-001",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0089",
+        "name": "Suarez LLC",
+        "industry": "SUBSCRIPTION",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0090",
+        "name": "Moore-Bass",
+        "industry": "FOOD_DELIVERY",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-005",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0091",
+        "name": "Turner, Riggs and Roman",
+        "industry": "FOOD_DELIVERY",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0092",
+        "name": "Smith, Montoya and Evans",
+        "industry": "TRAVEL",
+        "country": "India",
+        "currency": "INR",
+        "provider_ids": [
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0093",
+        "name": "Garcia, Humphrey and Baker",
+        "industry": "E_COMMERCE",
+        "country": "Germany",
+        "currency": "EUR",
+        "provider_ids": [
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0094",
+        "name": "Newton and Sons",
+        "industry": "FINANCIAL_SERVICES",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-005",
+            "PRV-001"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0095",
+        "name": "Campbell-Clark",
+        "industry": "FOOD_DELIVERY",
+        "country": "United Kingdom",
+        "currency": "GBP",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0096",
+        "name": "Harris-Walters",
+        "industry": "TRAVEL",
+        "country": "Singapore",
+        "currency": "SGD",
+        "provider_ids": [
+            "PRV-002",
+            "PRV-001",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0097",
+        "name": "Wagner-King",
+        "industry": "SUBSCRIPTION",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-001",
+            "PRV-003",
+            "PRV-004"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0098",
+        "name": "Davis Group",
+        "industry": "SUBSCRIPTION",
+        "country": "United States",
+        "currency": "USD",
+        "provider_ids": [
+            "PRV-003",
+            "PRV-001",
+            "PRV-002"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "SUSPENDED"
+    },
+    {
+        "partner_id": "PTR-0099",
+        "name": "Williams-Cook",
+        "industry": "TRAVEL",
+        "country": "Australia",
+        "currency": "AUD",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-002",
+            "PRV-005"
+        ],
+        "payout_service_id": "SVC-006",
+        "status": "ACTIVE"
+    },
+    {
+        "partner_id": "PTR-0100",
+        "name": "Walsh LLC",
+        "industry": "FOOD_DELIVERY",
+        "country": "Canada",
+        "currency": "CAD",
+        "provider_ids": [
+            "PRV-004",
+            "PRV-003"
+        ],
+        "payout_service_id": "SVC-002",
+        "status": "ACTIVE"
+    }
+]

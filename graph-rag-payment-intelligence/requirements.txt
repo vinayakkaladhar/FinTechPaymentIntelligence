@@ -1,0 +1,12 @@
+faker
+pandas
+numpy
+neo4j
+python-dotenv
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+langchain_chroma

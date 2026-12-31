@@ -1,0 +1,27 @@
+[
+    {
+        "provider_id": "PRV-001",
+        "name": "Stripe",
+        "status": "ACTIVE"
+    },
+    {
+        "provider_id": "PRV-002",
+        "name": "Adyen",
+        "status": "ACTIVE"
+    },
+    {
+        "provider_id": "PRV-003",
+        "name": "PayPal",
+        "status": "ACTIVE"
+    },
+    {
+        "provider_id": "PRV-004",
+        "name": "Checkout.com",
+        "status": "ACTIVE"
+    },
+    {
+        "provider_id": "PRV-005",
+        "name": "Worldpay",
+        "status": "ACTIVE"
+    }
+]
